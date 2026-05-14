@@ -1,0 +1,8 @@
+# robots.txt for https://ayazuldinintro.netlify.app/
+# Allows all search engines to crawl and index the site
+
+User-agent: *
+Allow: /
+
+# Sitemap location — helps Google discover all pages
+Sitemap: https://ayazuldinintro.netlify.app/sitemap.xml

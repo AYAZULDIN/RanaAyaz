@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!--
+    XML Sitemap for AyazulDin's website.
+    Submit this URL to Google Search Console:
+    https://ayazuldinintro.netlify.app/sitemap.xml
+
+    Steps to submit:
+    1. Go to https://search.google.com/search-console/
+    2. Add your property (https://ayazuldinintro.netlify.app/)
+    3. Verify ownership via HTML meta tag (see index.html comment)
+    4. Go to Sitemaps section and submit this URL
+  -->
+  <url>
+    <loc>https://ayazuldinintro.netlify.app/</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
